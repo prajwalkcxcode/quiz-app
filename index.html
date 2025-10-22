@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-900 flex justify-center items-center h-screen">
+  <div class="bg-gray-800 text-white w-[90%] max-w-md rounded-2xl p-6 shadow-xl flex flex-col gap-6">
+
+    <!-- Header -->
+    <h1 class="text-2xl font-bold text-center text-yellow-400">Quiz App</h1>
+
+    <!-- Question -->
+    <div id="question-container" class="text-center">
+      <h2 id="question" class="text-lg font-semibold mb-4">Question text goes here...</h2>
+    </div>
+
+    <!-- Options -->
+    <div id="options" class="flex flex-col gap-3">
+      <button class="option-btn bg-gray-700 hover:bg-gray-600 py-2 px-4 rounded-lg text-left">Option 1</button>
+      <button class="option-btn bg-gray-700 hover:bg-gray-600 py-2 px-4 rounded-lg text-left">Option 2</button>
+      <button class="option-btn bg-gray-700 hover:bg-gray-600 py-2 px-4 rounded-lg text-left">Option 3</button>
+      <button class="option-btn bg-gray-700 hover:bg-gray-600 py-2 px-4 rounded-lg text-left">Option 4</button>
+    </div>
+
+    <!-- Next Button -->
+    <button id="next-btn" class="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold py-2 px-4 rounded-lg mt-4">
+      Next
+    </button>
+
+    <!-- Score Display (Hidden initially) -->
+    <div id="result" class="hidden text-center mt-4">
+      <h2 class="text-xl font-bold mb-2">Quiz Completed!</h2>
+      <p id="score" class="text-lg text-gray-300"></p>
+      <button id="restart-btn"
+        class="mt-4 bg-yellow-400 hover:bg-yellow-500 text-black font-semibold py-2 px-4 rounded-lg">
+        Restart
+      </button>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
